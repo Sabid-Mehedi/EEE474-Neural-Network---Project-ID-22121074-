@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Dataset folders (do NOT upload large data)
+Easy/data/
+Medium/data/
+Hard/data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+Thumbs.db
