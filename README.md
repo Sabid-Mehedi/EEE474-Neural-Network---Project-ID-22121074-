@@ -1,4 +1,4 @@
-\# Neural Music Clustering using Variational Autoencoders (VAEs)
+\# Unsupervised Learning Project: VAE for Hybrid Language Music Clustering
 
 
 
